@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">Detects which app is currently open so Privacy Display can automatically switch its profile for apps you select. It does not read screen text or window contents.</string>
+</resources>
